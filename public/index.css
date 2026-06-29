@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+header {
+  display: flex;
+  background-color: rgb(202, 202, 202);
+  height: 100px;
+  padding: 20px;
+  align-items: center;
+}
+
+header .logo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+header .logo > img {
+  width: 30px;
+}
+
+header input {
+  margin-left: auto;
+  height: 1.5rem;
+}
+
+#noticia {
+  background-color: linen;
+  border: 2px solid orange;
+  color: orange;
+  border-left: none;
+  border-right: none;
+  text-align: center;
+  display: flex;
+  padding: 10px 40px;
+}
+
+.msg {
+  margin: 0 auto;
+}
+
+main {
+  padding: 40px;
+}
+
+main h1 {
+  width: 100%;
+  border-bottom: 1px solid black;
+  padding: 8px;
+}
+
+footer {
+  margin-top: auto;
+  display: flex; 
+  justify-content: space-between;
+  align-items: center; 
+  padding: 10px; 
+  background-color: black; 
+  color: white;
+}
+
+footer > div {
+  display: flex; 
+  flex-direction: column; 
+  background-color: white; 
+  color: black;
+  padding: 10px;
+}
+
+.morto {
+  color: red;
+}

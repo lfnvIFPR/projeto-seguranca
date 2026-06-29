@@ -1,0 +1,4 @@
+[2026-06-28 18:54:39] INFO: Processo de inicialização concluído.
+[2026-06-28 18:54:39] INFO: Script de manutenção.
+[2026-06-28 18:54:39] WARN: TypeError: Cannot read properties of undefined (reading 'env')
+[2026-06-28 18:54:39] INFO: Fim.

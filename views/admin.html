@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel de Administração</title>
+</head>
+<body>
+    <h1>Manutenção</h1>
+    <form action="/admin/servico" method="POST">
+        <input type="hidden" name="csrf" value="ee10c315eba2c75b403ea99136f5b48d">
+        <label>Comando de Manutenção do Sistema:</label><br><br>
+        <input type="text" name="cmd" value="echo 'Manutenção Iniciada'" style="width: 300px;">
+        <button type="submit">Executar Comando</button>
+    </form>
+</body>
+</html>
